@@ -1,0 +1,32 @@
+attn-20261226-121844-5298 fix:73405 sync fast {'clean': 1000} divergences 0
+attn-20261226-121908-5346 fix:73405 async fast {'clean': 1000} divergences 0
+hybrid-20261226-121933-5405 fix:73405 sync fast {'clean': 1000} divergences 0
+hybrid-20261226-122023-5472 fix:73405 async fast {'clean': 1000} divergences 0
+offload-20261226-122111-5537 fix:73405 sync fast {'clean': 1000} divergences 0
+offload-20261226-122139-5598 fix:73405 async fast {'clean': 1000} divergences 0
+offload-hybrid-20261226-122207-5644 fix:73405 sync fast {'clean': 1000} divergences 0
+offload-hybrid-20261226-122239-5739 fix:73405 async fast {'clean': 1000} divergences 0
+swa-20261226-122312-5795 fix:73405 sync fast {'clean': 1000} divergences 0
+swa-20261226-122337-5871 fix:73405 async fast {'clean': 1000} divergences 0
+swa-full-20261226-122402-5920 fix:73405 sync fast {'clean': 1000} divergences 0
+swa-full-20261226-122436-5979 fix:73405 async fast {'clean': 1000} divergences 0
+swa-hybrid-20261226-122510-6028 fix:73405 sync fast {'clean': 1000} divergences 0
+swa-hybrid-20261226-122537-6094 fix:73405 async fast {'clean': 1000} divergences 0
+offloading-20261226-122605-6137 fix:73405 sync fast {'clean': 1000} divergences 0
+offloading-20261226-122639-6231 fix:73405 async fast {'clean': 1000} divergences 0
+offloading-hybrid-20261226-122756-6364 fix:73405 sync fast {'clean': 916, 'violation': 84} divergences 0
+offloading-hybrid-20261226-122852-6513 fix:73405 async fast {'clean': 986, 'violation': 14} divergences 0
+offloading-sync-20261226-122944-6634 fix:73405 sync fast {'clean': 1000} divergences 0
+offloading-sync-20261226-123102-6721 fix:73405 async fast {'clean': 1000} divergences 0
+offloading-hybrid-sync-20261226-123210-6790 fix:73405 sync fast {'clean': 436, 'violation': 473, 'engine-exception': 91} divergences 0
+offloading-hybrid-sync-20261226-123254-6943 fix:73405 async fast {'violation': 436, 'clean': 458, 'engine-exception': 106} divergences 0
+84 offloading-hybrid False fix:73405 fast violation B
+14 offloading-hybrid True fix:73405 fast violation B
+91 offloading-hybrid-sync False fix:73405 fast engine-exception A
+22 offloading-hybrid-sync False fix:73405 fast violation B
+400 offloading-hybrid-sync False fix:73405 fast violation P72696
+51 offloading-hybrid-sync False fix:73405 fast violation P72696+B
+106 offloading-hybrid-sync True fix:73405 fast engine-exception A
+1 offloading-hybrid-sync True fix:73405 fast violation B
+426 offloading-hybrid-sync True fix:73405 fast violation P72696
+9 offloading-hybrid-sync True fix:73405 fast violation P72696+B

@@ -1,0 +1,21 @@
+31210 async=False bug={'clean': 39, 'violation': 161} fixed={'clean': 200} differential=161/200 o0_of_those=43
+    labels={'output-mismatch': 43, 'read:uninit': 43, 'war-race': 143, 'stale-store:uninit': 60, 'ready-mismatch:uninit': 60, 'ready-mismatch:wrong-history': 22}
+31210 async=True bug={'clean': 39, 'violation': 161} fixed={'clean': 200} differential=161/200 o0_of_those=43
+    labels={'output-mismatch': 43, 'read:uninit': 43, 'war-race': 143, 'stale-store:uninit': 60, 'ready-mismatch:uninit': 60, 'ready-mismatch:wrong-history': 22}
+72696-order-restored async=False bug={'violation': 200} fixed={'clean': 200} differential=200/200 o0_of_those=200
+    labels={'mamba/read:wrong-history': 200, 'output-mismatch': 200, 'unsatisfied-consume': 190, 'read:wrong-history': 200, 'mamba/read:uninit': 200}
+72696-order-restored async=True bug={'engine-exception': 200} fixed={'engine-exception': 200} differential=0/200 o0_of_those=0
+    labels={'unsatisfied-consume': 151, 'mamba/read:uninit': 200, 'ValueError: Cannot get 1 free blocks from the pool': 200}
+72696-frozen-harness async=False bug={'clean': 200} fixed={'clean': 200} differential=0/200 o0_of_those=0
+    labels={}
+72696-frozen-harness async=True bug={'engine-exception': 200} fixed={'engine-exception': 200} differential=0/200 o0_of_those=0
+    labels={'ValueError: Cannot get 1 free blocks from the pool': 200}
+72696-order-restored-pool18 async=False bug={'violation': 200} fixed={'clean': 200} differential=200/200 o0_of_those=200
+    labels={'mamba/read:wrong-history': 200, 'output-mismatch': 200, 'unsatisfied-consume': 190, 'read:wrong-history': 200, 'mamba/read:uninit': 200}
+72696-order-restored-pool18 async=True bug={'violation': 200} fixed={'clean': 200} differential=200/200 o0_of_those=200
+    labels={'mamba/read:wrong-history': 200, 'output-mismatch': 200, 'unsatisfied-consume': 190, 'read:wrong-history': 200, 'mamba/read:uninit': 200}
+72696-frozen-harness-pool18 async=False bug={'clean': 200} fixed={'clean': 200} differential=0/200 o0_of_those=0
+    labels={}
+72696-frozen-harness-pool18 async=True bug={'clean': 200} fixed={'clean': 200} differential=0/200 o0_of_those=0
+    labels={}
+63653 probe: offload chunk = 2 GPU blocks, sliding window: {'unmodeled(offload_store_shape)': 9, 'clean': 1}

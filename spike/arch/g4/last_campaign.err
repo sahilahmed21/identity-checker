@@ -1,0 +1,45 @@
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+campaign offloading-hybrid-sync-20261226-201447-13122
+Could not retrieve safetensors metadata for facebook/opt-125m (Hub fetch failed and the cached snapshot holds no weights yet).
+sync_load_budget_bytes=128 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=1073741824 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=32 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=1073741824 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=1073741824 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=1073741824 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+Pinned host memory is not available on this platform; UVA buffers fall back to pageable host memory with explicit host-to-device copies.
+Pinned host memory is not available on this platform; UVA buffers fall back to pageable host memory with explicit host-to-device copies.
+Pinned host memory is not available on this platform; UVA buffers fall back to pageable host memory with explicit host-to-device copies.
+Pinned host memory is not available on this platform; UVA buffers fall back to pageable host memory with explicit host-to-device copies.
+Pinned host memory is not available on this platform; UVA buffers fall back to pageable host memory with explicit host-to-device copies.
+Pinned host memory is not available on this platform; UVA buffers fall back to pageable host memory with explicit host-to-device copies.
+sync_load_budget_bytes=512 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=512 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=1073741824 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=64 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=128 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=512 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=128 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=128 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=128 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=64 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=1073741824 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=512 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=64 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=32 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=256 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=64 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=128 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=256 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=64 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=32 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+Request r5: dropping 1 unstored chunk(s) whose source blocks were reused
+Request r3: abandoning its drain after 1 declined pass(es)
+Request r1: abandoning its drain after 1 declined pass(es)
+Request r12: dropping 5 unstored chunk(s) whose source blocks were reused
+Request r5: dropping 1 unstored chunk(s) whose source blocks were reused
+sync_load_budget_bytes=256 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+sync_load_budget_bytes=32 is not supported for models with Mamba layers yet; loading CPU hits asynchronously instead.
+Request r3: abandoning its drain after 1 declined pass(es)
+Request r1: abandoning its drain after 1 declined pass(es)
+Request r12: dropping 5 unstored chunk(s) whose source blocks were reused

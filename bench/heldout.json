@@ -1,0 +1,19 @@
+{
+  "frozen": "2026-12-26, before Stage 4 (offload, PCT) and Stage 6 (search evaluation)",
+  "rule": "Evaluated once, in Stage 6. No adapter, generator or strategy work may target these. Bugs needing unmodelled paths join the evaluation when their path is modelled.",
+  "dev": [
+    {"id": "PR #73405", "why": "Stage 0 target"},
+    {"id": "#70066 / revert PR #70068", "why": "G1 target"},
+    {"id": "inject:keycollide", "why": "Stage 0 injection"},
+    {"id": "inject:fence", "why": "G3 injection"},
+    {"id": "#45704 / #47282", "why": "G3 real offload bug: the only offload bug modellable on 0.35.0 without spec decode or sliding window. Moved from the held-out candidates"}
+  ],
+  "heldout": [
+    {"id": "PR #70440", "summary": "load overwrites in-use KV after free and realloc (draft model)", "needs": "spec decode"},
+    {"id": "#63653", "summary": "offloading loads never-written KV for sliding-window layers", "needs": "sliding window"},
+    {"id": "#53912 / #43559", "summary": "MTP + prefix caching corrupts hybrid output", "needs": "spec decode (MTP)"},
+    {"id": "PR #72696", "summary": "hybrid Mamba sync loads give wrong output", "needs": "offload on hybrid"},
+    {"id": "#31210", "summary": "OffloadingConnector restores bad KV under load", "needs": "offload; reproducibility on 0.35 unknown"},
+    {"id": "#43996", "summary": "P/D + spec decode prefix trimming drops the wrong block", "needs": "P/D, spec decode"}
+  ]
+}

@@ -1,0 +1,3 @@
+{"model": "attn", "seeds": 100, "fast_clean": 100, "faithful_violation": 100}
+{"model": "hybrid", "seeds": 30, "fast_clean": 30, "faithful_violation": 30}
+{"model": "faithful", "seeds": 100, "fast_clean": 100, "faithful_violation": 100}

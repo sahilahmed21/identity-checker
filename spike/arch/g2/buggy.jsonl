@@ -1,0 +1,7 @@
+{"model": "attn", "variant": "stock", "async_": false, "seeds": 250, "statuses": {"clean": 250}, "divergences": []}
+{"model": "attn", "variant": "stock", "async_": true, "seeds": 250, "statuses": {"clean": 250}, "divergences": []}
+{"model": "faithful", "variant": "stock", "async_": false, "seeds": 150, "statuses": {"clean": 150}, "divergences": []}
+{"model": "attn", "variant": "inject:keycollide", "async_": false, "seeds": 100, "statuses": {"violation": 100}, "divergences": []}
+{"model": "hybrid", "variant": "fix:73405,revert:70068", "async_": false, "seeds": 25, "statuses": {"violation": 25}, "divergences": []}
+{"model": "hybrid", "variant": "fix:73405,revert:70068", "async_": true, "seeds": 25, "statuses": {"violation": 25}, "divergences": []}
+{"model": "hybrid", "variant": "stock", "async_": false, "seeds": 40, "statuses": {"clean": 39, "violation": 1}, "divergences": []}

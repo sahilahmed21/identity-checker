@@ -1,0 +1,46 @@
+{
+ "frozen": "2026-12-26",
+ "files": {
+  "idcheck/__init__.py": "ed5c04ad46a4bfddd40d0e00054e26295d3270d7feb73e10133171f3c17b3255",
+  "idcheck/__main__.py": "261ca926a4d77afaba1dd4863998d38f7370295b98046b202202a924541d321a",
+  "idcheck/adapters/__init__.py": "6a79422564a92e91c35d2f80eb8e6d5612023c7068a2d30cd835db3b47940e10",
+  "idcheck/adapters/vllm035.py": "caa93fd82a0fd16e424e1015495cd361449198c395f6f532fed34c9bfb3b2e41",
+  "idcheck/campaign.py": "39715e903be1eaf95c24a169de6e919c25a792a014010aebefd260afc51991a7",
+  "idcheck/faithful.py": "9ced085721bb1648f613155c26e220d85e3ca854ba4affe32510e734c7475566",
+  "idcheck/keyfn.py": "12c953739311351f205e2a47be30f26919a5b58e8efa720ce91cbadca1b590e1",
+  "idcheck/model.py": "6a4b7042af9f47fee2dc7c02dc1090a66969bc9baf312f7131adff1cb78983b5",
+  "idcheck/offload.py": "2d1d9becfd091669a45f5769ab8d3959e38269a2778127fd5417ed45b80739ee",
+  "idcheck/offloading.py": "f17b62d9770d445bc4237ba8e7455d3ce2b286da9eeac6cb7715d83648669de6",
+  "idcheck/oracle.py": "17766c769bad309028b27e976093620830f8eb4db2a22acdb12e3f6302cd0019",
+  "idcheck/run.py": "71f6403e346bf7b8707a95dae174a023c0605760413a73b3cd51606796c76960",
+  "idcheck/shrink.py": "daae7b3dbf8913fae079e5d951ff37242bd7dac956c1c0c4090d71c61960e786",
+  "idcheck/store.py": "593979ceb1ba33e9e5227c423d6669673399ad8b8767d16a93f9005a35530dca",
+  "idcheck/strategies.py": "5a63f88dfbd566492929e2237e704ec149772312c431bc06f0a38755b392f17d",
+  "idcheck/worker.py": "60ec0d76e94966991ad509977a75eeae4b46d8708ddde68dcca6143e2776afcd",
+  "spike/arch/s6/eval.py": "b7fd7e0392ade0e8afcd1cc6acb5726f9b6cb9078898c1d55376f8766628d6fc",
+  "spike/arch/s6/run.sh": "3a539aa34fadba0428fa608330d5cf8d1fab4c3cc422963ea689e6567fd83438",
+  "spike/arch/w.sh": "c24e4625b6a8a80a7f10851d21c1e339f24e15946a1dd1becc72521730f57bb1"
+ },
+ "dev_command": "bash spike/arch/s6/run.sh --seeds 10 --jobs 4 --json spike/arch/s6/dev.json",
+ "heldout_command": "bash spike/arch/s6/run.sh --seeds 10 --jobs 4 --bugs spike/arch/s6b/bugs.json --patch spike/arch/s6b/patch.py --json spike/arch/s6b/heldout.json",
+ "dev_budgets_secs": {
+  "73405": 90,
+  "70066": 30,
+  "keycollide": 5,
+  "fence": 20,
+  "45704": 20,
+  "A-70742": 20,
+  "B-59409": 40
+ },
+ "heldout_budget_rule": "each held-out entry gets budget 90 (seconds per cell), the largest dev budget",
+ "seeds": 10,
+ "jobs": 4,
+ "strategies": [
+  "random",
+  "novelty",
+  "dependency",
+  "conflict",
+  "pct",
+  "targeted"
+ ]
+}

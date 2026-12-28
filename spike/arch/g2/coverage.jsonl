@@ -1,0 +1,3 @@
+{"model": "attn", "seeds": 100, "worker_steps": 5225, "mamba_checkpoints": 0}
+{"model": "hybrid", "seeds": 30, "blocks_zeroed": 1764, "mamba_precopies": 385, "worker_steps": 4643, "mamba_checkpoints": 115, "cow_blocks_copied": 53}
+{"model": "faithful", "seeds": 100, "worker_steps": 3441, "mamba_checkpoints": 48, "blocks_zeroed": 1764, "mamba_precopies": 447, "cow_blocks_copied": 150}

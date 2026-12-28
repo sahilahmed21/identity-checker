@@ -1,0 +1,23 @@
+offloading-hybrid-sync-20261226-141502-4776 stock sync fast {'violation': 997, 'clean': 828, 'engine-exception': 175} divergences 0
+offloading-hybrid-sync-20261226-141604-4852 stock async fast {'clean': 916, 'violation': 878, 'engine-exception': 206} divergences 0
+offloading-hybrid-sync-20261226-141702-4940 fix:73405 sync fast {'violation': 978, 'clean': 847, 'engine-exception': 175} divergences 0
+offloading-hybrid-sync-20261226-141810-5019 fix:73405 async fast {'clean': 918, 'violation': 877, 'engine-exception': 205} divergences 0
+offloading-hybrid-sync-20261226-141909-5193 fix:73405,fix:72696 sync fast {'clean': 1814, 'violation': 186} divergences 0
+offloading-hybrid-sync-20261226-142008-5247 fix:73405,fix:72696 async fast {'clean': 1970, 'violation': 30} divergences 0
+fix:73405 sync: flagged 1153/2000, of them clean with fix:72696 967; first [930000, 930002, 930005, 930008, 930009]
+  labels {'mamba/read:uninit': 1036, 'mamba/read:wrong-history': 1031, 'mamba/unknown-key': 765, 'read:wrong-history': 1031, 'unknown-key': 914, 'unsatisfied-consume': 896, 'mamba/ready-mismatch:wrong-history': 778, 'mamba/stale-store:wrong-history': 722, 'ready-mismatch:wrong-history': 870, 'stale-store:wrong-history': 659, 'output-mismatch': 446, 'war-race': 13}
+stock sync: flagged 1172/2000, of them clean with fix:72696 986; first [930000, 930002, 930005, 930008, 930009]
+  labels {'mamba/read:uninit': 1036, 'mamba/read:wrong-history': 1032, 'mamba/unknown-key': 766, 'read:wrong-history': 1032, 'unknown-key': 915, 'unsatisfied-consume': 894, 'mamba/ready-mismatch:wrong-history': 779, 'mamba/stale-store:wrong-history': 723, 'ready-mismatch:wrong-history': 871, 'stale-store:wrong-history': 659, 'orphaned-claim:wrong-history': 54, 'output-mismatch': 447, 'war-race': 14, 'mamba/orphaned-claim:uninit': 4, 'orphaned-claim:uninit': 7, 'orphaned-claim': 3, 'unsatisfied-consume:wrong-history': 1, 'mamba/orphaned-claim:wrong-history': 1}
+fix:73405 async: flagged 1082/2000, of them clean with fix:72696 1052; first [933001, 933005, 933006, 933011, 933012]
+  labels {'mamba/read:uninit': 1005, 'mamba/read:wrong-history': 983, 'mamba/unknown-key': 755, 'read:wrong-history': 985, 'unknown-key': 847, 'unsatisfied-consume': 856, 'mamba/ready-mismatch:wrong-history': 741, 'mamba/stale-store:wrong-history': 628, 'ready-mismatch:wrong-history': 775, 'stale-store:wrong-history': 592, 'output-mismatch': 471, 'war-race': 15}
+stock async: flagged 1084/2000, of them clean with fix:72696 1054; first [933001, 933005, 933006, 933011, 933012]
+  labels {'mamba/read:uninit': 1005, 'mamba/read:wrong-history': 983, 'mamba/unknown-key': 757, 'read:wrong-history': 985, 'unknown-key': 848, 'unsatisfied-consume': 856, 'mamba/ready-mismatch:wrong-history': 741, 'mamba/stale-store:wrong-history': 627, 'ready-mismatch:wrong-history': 775, 'stale-store:wrong-history': 592, 'output-mismatch': 471, 'war-race': 15, 'mamba/orphaned-claim:uninit': 4, 'mamba/unsatisfied-consume:uninit': 2, 'orphaned-claim:uninit': 3, 'unsatisfied-consume:wrong-history': 1, 'orphaned-claim:wrong-history': 2}
+135 offloading-hybrid-sync False fix:73405 fast engine-exception A
+1 offloading-hybrid-sync False fix:73405 fast violation B
+805 offloading-hybrid-sync False fix:73405 fast violation P72696
+26 offloading-hybrid-sync False fix:73405 fast violation P72696+B
+186 offloading-hybrid-sync False fix:73405,fix:72696 fast violation B
+199 offloading-hybrid-sync True fix:73405 fast engine-exception A
+851 offloading-hybrid-sync True fix:73405 fast violation P72696
+2 offloading-hybrid-sync True fix:73405 fast violation P72696+B
+30 offloading-hybrid-sync True fix:73405,fix:72696 fast violation B

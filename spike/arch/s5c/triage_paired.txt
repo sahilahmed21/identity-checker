@@ -1,0 +1,31 @@
+attn-20261226-123337-7087 fix:73405 sync paired {'clean': 150} divergences 0
+attn-20261226-123748-7342 fix:73405 async paired {'clean': 150} divergences 0
+hybrid-20261226-124006-7462 fix:73405 sync paired {'clean': 150} divergences 0
+hybrid-20261226-125149-8020 fix:73405 async paired {'clean': 150} divergences 0
+offload-20261226-130211-8461 fix:73405 sync paired {'clean': 150} divergences 0
+offload-20261226-130438-8624 fix:73405 async paired {'clean': 150} divergences 0
+offload-hybrid-20261226-130704-8725 fix:73405 sync paired {'clean': 149, 'step_cap': 1} divergences 0
+offload-hybrid-20261226-131157-8972 fix:73405 async paired {'clean': 150} divergences 0
+swa-20261226-131703-9258 fix:73405 sync paired {'clean': 150} divergences 0
+swa-20261226-132004-9454 fix:73405 async paired {'clean': 150} divergences 0
+swa-full-20261226-132303-9602 fix:73405 sync paired {'clean': 150} divergences 0
+swa-full-20261226-132723-9829 fix:73405 async paired {'clean': 150} divergences 0
+swa-hybrid-20261226-133150-10029 fix:73405 sync paired {'clean': 150} divergences 0
+swa-hybrid-20261226-133731-10308 fix:73405 async paired {'clean': 150} divergences 0
+offloading-20261226-134336-10586 fix:73405 sync paired {'clean': 150} divergences 0
+offloading-20261226-134611-10740 fix:73405 async paired {'clean': 150} divergences 0
+offloading-hybrid-20261226-134835-10883 fix:73405 sync paired {'clean': 140, 'violation': 10} divergences 0
+offloading-hybrid-20261226-135315-11095 fix:73405 async paired {'clean': 150} divergences 0
+offloading-sync-20261226-135759-11315 fix:73405 sync paired {'clean': 150} divergences 0
+offloading-sync-20261226-140037-11458 fix:73405 async paired {'clean': 150} divergences 0
+offloading-hybrid-sync-20261226-140306-11588 fix:73405 sync paired {'violation': 64, 'clean': 74, 'engine-exception': 12} divergences 0
+offloading-hybrid-sync-20261226-142108-5331 fix:73405 async paired {'violation': 71, 'clean': 64, 'engine-exception': 15} divergences 0
+1 offload-hybrid False fix:73405 paired step_cap step_cap
+10 offloading-hybrid False fix:73405 paired violation B
+12 offloading-hybrid-sync False fix:73405 paired engine-exception A
+6 offloading-hybrid-sync False fix:73405 paired violation B
+52 offloading-hybrid-sync False fix:73405 paired violation P72696
+6 offloading-hybrid-sync False fix:73405 paired violation P72696+B
+15 offloading-hybrid-sync True fix:73405 paired engine-exception A
+70 offloading-hybrid-sync True fix:73405 paired violation P72696
+1 offloading-hybrid-sync True fix:73405 paired violation P72696+B

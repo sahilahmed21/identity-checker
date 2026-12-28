@@ -1,0 +1,16 @@
+prompt 68 tokens, block 16; a hit of 64 tokens
+ hybrid, pool 6, sync:   free 5: scheduled=[] sync=False
+ hybrid, pool 6, async:  free 5: scheduled=[] sync=False
+ attention only, pool 6, sync: free 5: scheduled=['r'] sync=True
+ hybrid, pool 7, sync:   free 6: RAISED Cannot get 1 free blocks from the pool
+ hybrid, pool 7, async:  free 6: scheduled=[] sync=False
+ attention only, pool 7, sync: free 6: scheduled=['r'] sync=True
+ hybrid, pool 8, sync:   free 7: scheduled=['r'] sync=True
+ hybrid, pool 8, async:  free 7: scheduled=[] sync=False
+ attention only, pool 8, sync: free 7: scheduled=['r'] sync=True
+ hybrid, pool 9, sync:   free 8: scheduled=['r'] sync=True
+ hybrid, pool 9, async:  free 8: scheduled=[] sync=False
+ attention only, pool 9, sync: free 8: scheduled=['r'] sync=True
+ hybrid, pool 10, sync:   free 9: scheduled=['r'] sync=True
+ hybrid, pool 10, async:  free 9: scheduled=[] sync=False
+ attention only, pool 10, sync: free 9: scheduled=['r'] sync=True

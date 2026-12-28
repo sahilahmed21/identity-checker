@@ -1,0 +1,7 @@
+[
+ {"name": "ctl-attn", "model": "attn", "variant": "fix:73405", "async_sched": false, "detect": "unexplained", "budget": 15},
+ {"name": "ctl-hybrid", "model": "hybrid", "variant": "fix:73405", "async_sched": true, "detect": "unexplained", "budget": 15},
+ {"name": "ctl-offload", "model": "offload", "variant": "fix:73405", "async_sched": true, "detect": "unexplained", "budget": 15},
+ {"name": "ctl-offloading-hybrid-sync", "model": "offloading-hybrid-sync", "variant": "fix:73405", "async_sched": false, "detect": "unexplained", "budget": 15},
+ {"name": "ctl-offloading-hybrid", "model": "offloading-hybrid", "variant": "fix:73405", "async_sched": false, "detect": "unexplained", "budget": 15}
+]

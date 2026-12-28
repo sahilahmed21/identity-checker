@@ -1,0 +1,4 @@
+[
+ {"name": "31210", "model": "offloading", "variant": "fix:73405,revert:31341", "async_sched": true, "detect": "differential", "budget": 90},
+ {"name": "72696-order-restored", "model": "offloading-hybrid-sync", "variant": "fix:73405,stock-order:70633", "async_sched": true, "detect": "differential", "budget": 90}
+]

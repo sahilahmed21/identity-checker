@@ -1,0 +1,15 @@
+pmu=16 policy=fcfs async_scheduling=True scenarios=1944 stalls=24 first=(9, (49, 0), (113, 0))
+first stall: num_blocks=9 (warm_len, extra)=((49, 0), (113, 0)) max_tokens=16 max_model_len=160 block_size=32
+STALL: running=0 waiting=0 kv_holding=2 free_blocks=0/9 step=210
+  A: status=WAITING computed=48 tokens=49 attn_blocks=[3, 1] mamba_blocks=[0, 2] still_needs=1 load_done=True
+  B: status=WAITING_FOR_REMOTE_KVS computed=112 tokens=113 attn_blocks=[8, 4, 5, 6] mamba_blocks=[0, 0, 0, 7] still_needs=0 load_done=True
+  nothing scheduled in 1000 further steps
+== main
+scheduler: /home/sahil/idc/vllm-main/vllm/v1/core/sched/scheduler.py
+pmu=16 policy=fcfs async_scheduling=True scenarios=1944 stalls=24 first=(9, (49, 0), (113, 0))
+first stall: num_blocks=9 (warm_len, extra)=((49, 0), (113, 0)) max_tokens=16 max_model_len=160 block_size=32
+STALL: running=0 waiting=0 kv_holding=2 free_blocks=0/9 step=210
+  A: status=WAITING computed=48 tokens=49 attn_blocks=[1, 8] mamba_blocks=[0, 2] still_needs=1 load_done=True
+  B: status=WAITING_FOR_REMOTE_KVS computed=112 tokens=113 attn_blocks=[3, 4, 5, 6] mamba_blocks=[0, 0, 0, 7] still_needs=0 load_done=True
+  nothing scheduled in 1000 further steps
+pmu=0 policy=fcfs async_scheduling=True scenarios=1944 stalls=0 first=None
