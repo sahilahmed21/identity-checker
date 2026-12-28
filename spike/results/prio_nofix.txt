@@ -1,0 +1,3 @@
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+Could not retrieve safetensors metadata for facebook/opt-125m (Hub fetch failed and the cached snapshot holds no weights yet).
+fix=0 policy=priority async=False workloads=20000 with_violation=12 kinds={'uninit': 240} first=(695, ('uninit', 'r7', 61), {'blocks': 22, 'seqs': 7, 'budget': 48, 'lpt': 15}) secs=296
