@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv*/
+
+# campaign output: regenerate with `python -m idcheck campaign`
+campaigns.db*
+runs.jsonl
+replays/*
+# replays the tests and docs use
+!replays/043151613efe9217.json
+!replays/05d659a5c74524fc.json
+!replays/0f6a67d4cc3c187f.json
+!replays/55b0edb9d8040517.json
+!replays/70df65a229bf52d4.json
+!replays/ca1d5afd5af42357.json
+!replays/d4790aff1db6840d.json
+!replays/d8108ccb47b1aa76.json
