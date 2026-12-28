@@ -1,6 +1,6 @@
 # E6: does forking after importing vLLM share memory (copy-on-write), so N workers cost << N x 1.2 GB?
 import os, sys, time, multiprocessing as mp
-sys.path.insert(0, "/mnt/c/Users/sahil/.t3/projects/identity-checker/spike")
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[1]))
 import harness as H
 H.run_workload(0, "priority")  # warm: build ModelConfig once in the parent
 def pss():

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Stage 5b injected faults: each found by search in both tiers. Controls on the same profiles: s5b_controls.sh.
-cd /mnt/c/Users/sahil/.t3/projects/identity-checker && source ~/idc/.venv/bin/activate
+cd "$(dirname "$0")/../.." && source ~/idc/.venv/bin/activate
 export HF_HUB_OFFLINE=1 TRITON_INTERPRET=1 PYTHONHASHSEED=0
 for c in "swa swa-free 300" "swa-full swa-free 300" "swa-hybrid swa-free 300" "offloading noflush 1000" \
          "offloading-sync noflush 1000" "offloading-sync earlysync 300"; do

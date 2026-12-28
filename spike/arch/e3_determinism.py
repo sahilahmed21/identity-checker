@@ -1,6 +1,6 @@
 # E3: is a workload's full scheduler trace identical across runs and across PYTHONHASHSEED?
 import hashlib, sys
-sys.path.insert(0, "/mnt/c/Users/sahil/.t3/projects/identity-checker/spike")
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[1]))
 import harness as H
 TR = []
 orig = H.Scheduler.schedule

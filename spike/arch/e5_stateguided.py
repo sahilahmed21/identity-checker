@@ -1,6 +1,6 @@
 # E5: state-guided search (coverage = pairs of abstract scheduler-state signatures) vs random.
 import multiprocessing as mp, random, sys, time
-sys.path.insert(0, "/mnt/c/Users/sahil/.t3/projects/identity-checker/spike")
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[1]))
 import harness as H
 from guided import mutate, mon, TOOL
 mon.set_events(TOOL, 0)  # no code coverage here

@@ -1,7 +1,7 @@
 #!/bin/bash
 # Stage 5b controls on fix:73405. Campaign ids s5b-* in campaigns.db; one JSON summary per line.
 # Usage: bash spike/arch/s5b_controls.sh fast|paired
-cd /mnt/c/Users/sahil/.t3/projects/identity-checker && source ~/idc/.venv/bin/activate
+cd "$(dirname "$0")/../.." && source ~/idc/.venv/bin/activate
 export HF_HUB_OFFLINE=1 TRITON_INTERPRET=1 PYTHONHASHSEED=0
 for m in swa swa-full swa-hybrid offloading offloading-hybrid offloading-sync offloading-hybrid-sync; do
   if [ "$1" = fast ]; then

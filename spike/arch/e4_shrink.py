@@ -1,6 +1,6 @@
 # E4: greedy shrink of a failing workload while the same violation kind persists.
 import copy, random, sys, time
-sys.path.insert(0, "/mnt/c/Users/sahil/.t3/projects/identity-checker/spike")
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[1]))
 import harness as H
 def fails(spec, mode):
     v, _ = H.run_workload(None, "priority", async_sched=mode, spec=spec)

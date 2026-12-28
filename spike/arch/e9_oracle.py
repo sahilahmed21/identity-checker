@@ -9,7 +9,7 @@ Usage: python e9_oracle.py N [--async] [--policy fcfs]   (env IDC_FIX / IDC_INJE
 """
 import os, random, sys, time
 from collections import Counter
-sys.path.insert(0, "/mnt/c/Users/sahil/.t3/projects/identity-checker/spike")
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[1]))
 import vllm.v1.core.kv_cache_utils as KU
 ORIG_HBT = KU.hash_block_tokens  # captured before harness applies any injection
 import harness as H

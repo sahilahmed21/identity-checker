@@ -13,8 +13,7 @@ plus the command that reproduces it.
 **Script locations.**
 - Spike scripts: `spike/`. Architecture experiments: `spike/arch/`.
 - Raw results: `spike/results/` and `spike/arch/results/`.
-- The scripts add `/mnt/c/Users/sahil/.t3/projects/identity-checker/spike` to `sys.path`. Run them
-  from WSL.
+- The scripts add `spike/` to `sys.path` relative to their own location. Run them from WSL.
 
 ## Phase 1: spike (vLLM 0.35.0, full attention, fake worker)
 Details: [../../spike/FINDINGS.md](../../spike/FINDINGS.md).

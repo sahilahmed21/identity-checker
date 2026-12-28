@@ -1,7 +1,7 @@
 #!/bin/bash
 # Stage 5c campaigns, after the step-order fix. One JSON summary per line in spike/arch/s5c/<part>.jsonl.
 # Usage (WSL): bash spike/arch/s5c/campaigns.sh 72696|fast|paired
-cd /mnt/c/Users/sahil/.t3/projects/identity-checker && source ~/idc/.venv/bin/activate
+cd "$(dirname "$0")/../../.." && source ~/idc/.venv/bin/activate
 export HF_HUB_OFFLINE=1 TRITON_INTERPRET=1 PYTHONHASHSEED=0
 P="attn hybrid offload offload-hybrid swa swa-full swa-hybrid offloading offloading-hybrid offloading-sync offloading-hybrid-sync"
 run() { python -m idcheck campaign "$@" 2>/dev/null; }

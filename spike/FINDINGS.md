@@ -138,7 +138,7 @@ needed to turn it into a number.
 ```
 wsl -d Ubuntu
 cd ~/idc && source .venv/bin/activate        # vLLM 0.35.0, source at ~/idc/vllm-src
-cd /mnt/c/Users/sahil/.t3/projects/identity-checker/spike
+cd spike   # from the repository root
 export HF_HUB_OFFLINE=1
 python harness.py -n 5000 [--async] [--policy fcfs]   # IDC_FIX=1 ports PR #73405
 IDC_SELFTEST=1 python harness.py -n 10                 # checker must fire
